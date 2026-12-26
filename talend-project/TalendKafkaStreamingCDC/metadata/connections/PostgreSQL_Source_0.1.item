@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_0StUMEk4EfGDhKoQOMRjvw" name="PostgreSQL_Source" id="_qllHkEk4EfGDhKoQOMRjvw" label="PostgreSQL_Source" dataPackage="_0Y-UQEk4EfGDhKoQOMRjvw" DatabaseType="PostgreSQL" DriverClass="org.postgresql.Driver" URL="jdbc:postgresql://localhost:5432/postgres?" dbVersionString="V9_X" Port="5432" Username="demo_user" Password="CHANGE_ME" ServerName="localhost" DatasourceName="" FileFieldName="" SID="postgres" SqlSynthax="" StringQuote="" NullChar="" DbmsId="postgres_id" ProductId="POSTGRESQL" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="public" supportNLS="false">
+    <taggedValue xmi:id="_0St7QEk4EfGDhKoQOMRjvw" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_0TiaoEk4EfGDhKoQOMRjvw" tag="package filter" value=""/>
+    <taggedValue xmi:id="_0TsLoEk4EfGDhKoQOMRjvw" tag="Status" value=""/>
+    <taggedValue xmi:id="_0TsLoUk4EfGDhKoQOMRjvw" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_0TsLokk4EfGDhKoQOMRjvw" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_0TsLo0k4EfGDhKoQOMRjvw" tag="Description" value=""/>
+    <taggedValue xmi:id="_0TsLpEk4EfGDhKoQOMRjvw" tag="Author" value=""/>
+    <taggedValue xmi:id="_0TsLpUk4EfGDhKoQOMRjvw" tag="otherParameter"/>
+    <taggedValue xmi:id="_0WqAEEk4EfGDhKoQOMRjvw" tag="DB ProductName" value="PostgreSQL"/>
+    <taggedValue xmi:id="_0WqAEUk4EfGDhKoQOMRjvw" tag="DB ProductVersion" value="16.13"/>
+    <taggedValue xmi:id="_0WqAEkk4EfGDhKoQOMRjvw" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <cdcConns xmi:id="_P1WAoEl3EfGgd_E2curovg">
+      <cdcTypes xmi:id="_P1WAoUl3EfGgd_E2curovg" linkDB="_QrEpMEk_EfGDhKoQOMRjvw" cdcConnection="_P1WAoEl3EfGgd_E2curovg">
+        <subscribers xmi:id="_P1WAo0l3EfGgd_E2curovg" name="TSUBSCRIBERS" id="_P1WAokl3EfGgd_E2curovg" label="TSUBSCRIBERS" system="true">
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P1WApEl3EfGgd_E2curovg" name="TALEND_CDC_TABLE_TO_WATCH" label="TALEND_CDC_TABLE_TO_WATCH" length="35" sourceType="VARCHAR2" talendType="id_String" key="true" nullable="false"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P1WApUl3EfGgd_E2curovg" name="TALEND_CDC_SUBSCRIBER_NAME" label="TALEND_CDC_SUBSCRIBER_NAME" length="50" sourceType="VARCHAR2" talendType="id_String" key="true" nullable="false"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P1WApkl3EfGgd_E2curovg" name="TALEND_CDC_CREATION_DATE" label="TALEND_CDC_CREATION_DATE" length="50" sourceType="DATE" talendType="id_Date" nullable="false"/>
+        </subscribers>
+        <subscribers xmi:id="_mNRr8El3EfGgd_E2curovg" name="TCDC_Customer" id="_mNRE4El3EfGgd_E2curovg" label="TCDC_Customer">
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr8Ul3EfGgd_E2curovg" name="TALEND_CDC_SUBSCRIBERS_NAME" label="TALEND_CDC_SUBSCRIBERS_NAME" length="50" sourceType="VARCHAR" talendType="id_String" nullable="false"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr8kl3EfGgd_E2curovg" name="TALEND_CDC_STATE" label="TALEND_CDC_STATE" length="1" sourceType="VARCHAR" talendType="id_String"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr80l3EfGgd_E2curovg" name="TALEND_CDC_TYPE" label="TALEND_CDC_TYPE" length="1" sourceType="VARCHAR" talendType="id_String"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr9El3EfGgd_E2curovg" name="TALEND_CDC_CREATION_DATE" label="TALEND_CDC_CREATION_DATE" length="50" sourceType="DATE" talendType="id_Date"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr9Ul3EfGgd_E2curovg" name="ID" label="ID" length="10" sourceType="INT4" talendType="id_Integer" key="true">
+            <initialValue xmi:id="_mNRr9kl3EfGgd_E2curovg"/>
+          </feature>
+        </subscribers>
+        <subscribers xmi:id="_mNRr90l3EfGgd_E2curovg" name="TCDC_VIEW_Customer" id="_mNRE4Ul3EfGgd_E2curovg" label="TCDC_VIEW_Customer">
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr-El3EfGgd_E2curovg" name="TALEND_CDC_SUBSCRIBERS_NAME" label="TALEND_CDC_SUBSCRIBERS_NAME" length="50" sourceType="VARCHAR" talendType="id_String" nullable="false"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr-Ul3EfGgd_E2curovg" name="TALEND_CDC_TYPE" label="TALEND_CDC_TYPE" length="1" sourceType="VARCHAR" talendType="id_String"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr-kl3EfGgd_E2curovg" name="TALEND_CDC_CREATION_DATE" label="TALEND_CDC_CREATION_DATE" length="50" sourceType="DATE" talendType="id_Date"/>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr-0l3EfGgd_E2curovg" name="ID" label="ID" length="10" sourceType="INT4" talendType="id_Integer" key="true">
+            <initialValue xmi:id="_mNRr_El3EfGgd_E2curovg"/>
+          </feature>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr_Ul3EfGgd_E2curovg" name="First_Name" label="First_Name" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+            <initialValue xmi:id="_mNRr_kl3EfGgd_E2curovg"/>
+          </feature>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRr_0l3EfGgd_E2curovg" name="Last_Name" label="Last_Name" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+            <initialValue xmi:id="_mNRsAEl3EfGgd_E2curovg"/>
+          </feature>
+          <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mNRsAUl3EfGgd_E2curovg" name="City" label="City" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+            <initialValue xmi:id="_mNRsAkl3EfGgd_E2curovg"/>
+          </feature>
+        </subscribers>
+      </cdcTypes>
+    </cdcConns>
+    <parameters xmi:id="_0St7QUk4EfGDhKoQOMRjvw" key="CONN_PARA_KEY_USERNAME" value="postgres"/>
+    <parameters xmi:id="_-mfRIEk4EfGDhKoQOMRjvw" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_0Y-UQEk4EfGDhKoQOMRjvw" name="postgres" dataManager="_0StUMEk4EfGDhKoQOMRjvw">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_0Y-UREk4EfGDhKoQOMRjvw" name="public">
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_DEQOMEk_EfGDhKoQOMRjvw" name="Customer" id="_DEL8wEk_EfGDhKoQOMRjvw" label="Customer" tableType="TABLE" attachedCDC="true" activatedCDC="true">
+        <feature xsi:type="relational:TdColumn" xmi:id="_e3CeMUl3EfGgd_E2curovg" name="ID" label="ID" length="10" sourceType="INT4" talendType="id_Integer" key="true">
+          <taggedValue xmi:id="_e3CeMkl3EfGgd_E2curovg" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_e3CeM0l3EfGgd_E2curovg" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_e3CeNEl3EfGgd_E2curovg" name="INT4" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_ET2N0Ek_EfGDhKoQOMRjvw" name="First_Name" label="First_Name" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_ET2N0Uk_EfGDhKoQOMRjvw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_ET2N0kk_EfGDhKoQOMRjvw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_ET2N00k_EfGDhKoQOMRjvw" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_ET2N1Ek_EfGDhKoQOMRjvw" name="Last_Name" label="Last_Name" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_ET2N1Uk_EfGDhKoQOMRjvw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_ET2N1kk_EfGDhKoQOMRjvw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_ET2N10k_EfGDhKoQOMRjvw" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_ET2N2Ek_EfGDhKoQOMRjvw" name="City" label="City" length="2147483647" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_ET2N2Uk_EfGDhKoQOMRjvw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_ET2N2kk_EfGDhKoQOMRjvw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_ET2N20k_EfGDhKoQOMRjvw" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+    </ownedElement>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>

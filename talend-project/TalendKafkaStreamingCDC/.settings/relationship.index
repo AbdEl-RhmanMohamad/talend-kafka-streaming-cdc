@@ -1,0 +1,40 @@
+[
+  {
+    "baseItem": {
+      "id": "_6bDtUElKEfGgd_E2curovg",
+      "version": "0.1",
+      "type": "job"
+    },
+    "relatedItems": [
+      {
+        "id": "_QrEpMEk_EfGDhKoQOMRjvw",
+        "version": "Latest",
+        "type": "property"
+      },
+      {
+        "id": "_qllHkEk4EfGDhKoQOMRjvw - Customer",
+        "version": "Latest",
+        "type": "schema"
+      }
+    ]
+  },
+  {
+    "baseItem": {
+      "id": "_X71t0ElPEfGgd_E2curovg",
+      "version": "0.1",
+      "type": "job"
+    },
+    "relatedItems": [
+      {
+        "id": "_QrEpMEk_EfGDhKoQOMRjvw",
+        "version": "Latest",
+        "type": "property"
+      },
+      {
+        "id": "_qllHkEk4EfGDhKoQOMRjvw",
+        "version": "Latest",
+        "type": "property"
+      }
+    ]
+  }
+]
