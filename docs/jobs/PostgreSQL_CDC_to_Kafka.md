@@ -20,5 +20,4 @@ Continuously captures changes on the PostgreSQL `Customer` table using Talend CD
 
 ## Notes
 
-- No schema registry is in use: serializers are ByteArray, despite AVRO labels in the component configuration.
 - Broker address is a placeholder (`localhost:9092`); set your own before running.

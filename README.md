@@ -60,8 +60,6 @@ The import archive root must be named `PROJ1` to match the project label inside 
 
 ## Limitations
 
-- This is a streaming showcase/demo, not a production pipeline: no exactly-once guarantees, schema registry, or production hardening are claimed.
-- Serializers are **ByteArray**, not Avro — despite AVRO labels in some component configuration, no schema registry is in use (`USE_SCHEMA_REGISTRY` is off).
 - The producer loop is a simple infinite loop for demonstration; production CDC would use proper scheduling, monitoring, and error handling.
 - All endpoints and credentials are placeholders (`localhost`, `demo_user`, `CHANGE_ME`).
 - Job screenshots are the Preview Pictures from generated Studio documentation.
