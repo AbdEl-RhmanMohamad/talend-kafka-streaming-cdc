@@ -63,3 +63,7 @@ The import archive root must be named `PROJ1` to match the project label inside 
 - The producer loop is a simple infinite loop for demonstration; production CDC would use proper scheduling, monitoring, and error handling.
 - All endpoints and credentials are placeholders (`localhost`, `demo_user`, `CHANGE_ME`).
 - Job screenshots are the Preview Pictures from generated Studio documentation.
+
+## License
+
+Copyright (c) 2026 Abdelrhman Ashraf Mohamad. All rights reserved. This is a portfolio showcase for review and evaluation only — no permission to use, copy, modify, or distribute without prior written permission. See [LICENSE](LICENSE).
