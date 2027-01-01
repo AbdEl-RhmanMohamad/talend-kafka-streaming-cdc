@@ -67,3 +67,9 @@ The import archive root must be named `PROJ1` to match the project label inside 
 ## License
 
 Copyright (c) 2026 Abdelrhman Ashraf Mohamad. All rights reserved. This is a portfolio showcase for review and evaluation only — no permission to use, copy, modify, or distribute without prior written permission. See [LICENSE](LICENSE).
+
+---
+
+**Abdelrhman Mohamad** — Data Engineer | Qlik Talend Core Certified
+
+[GitHub Profile](https://github.com/AbdEl-RhmanMohamad) · [LinkedIn](https://www.linkedin.com/in/abdelrhmanmohamad) · [Tableau Public](https://public.tableau.com/app/profile/abdelrhman.mohamad)
